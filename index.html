@@ -1,66 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DEEPBLUE | Explore the Hidden Ocean</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DeepBlue — an interactive journey through ocean layers and marine life.">
+  <title>DeepBlue | Explore the Ocean</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">D</span> DEEP<span>BLUE</span></a>
+  <nav id="mainNav">
+    <a href="#home">Home</a><a href="#zones">Ocean zones</a><a href="#life">Marine life</a><a href="#mission">Protect oceans</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <a class="nav-cta" href="#zones">Start exploring <span>↗</span></a>
+</header>
 
-    <header class="navbar">
-        <h2 class="logo">DEEP<span>BLUE</span></h2>
+<main>
+<section class="page hero active" id="home" data-page="1">
+  <div class="hero-glow"></div><div class="hero-copy">
+    <p class="eyebrow"><span class="pulse"></span> AN INTERACTIVE OCEAN JOURNEY</p>
+    <h1>Discover the<br><em>unknown blue.</em></h1>
+    <p class="hero-text">Dive beneath the surface and explore extraordinary life, hidden ecosystems and the mysteries of our ocean.</p>
+    <div class="hero-actions"><a class="button primary" href="#zones">Start exploring <span>→</span></a><a class="text-link" href="#about">Discover DeepBlue <span>↗</span></a></div>
+    <div class="hero-stats"><div><strong>04</strong><small>Ocean zones</small></div><div><strong>12</strong><small>Species to discover</small></div><div><strong>01</strong><small>Connected ocean</small></div></div>
+  </div>
+  <div class="hero-art" aria-label="Illustration of an underwater ocean scene">
+    <div class="sun"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
+    <div class="fish fish-one">◀</div><div class="fish fish-two">◀</div><div class="coral coral-a"></div><div class="coral coral-b"></div>
+    <div class="hero-label"><span>01 / 04</span><b>THE OCEAN,</b><b>BEYOND THE SURFACE.</b></div>
+  </div>
+  <div class="scroll-note">SCROLL TO DESCEND <span>↓</span></div>
+</section>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#explore">Explore</a>
-            <a href="#about">About</a>
-        </nav>
-    </header>
+<section class="page intro" id="about" data-page="2">
+  <div class="section-kicker">01 — THE BLUE PLANET</div><div class="split">
+    <div><h2>One ocean.<br><em>Many worlds.</em></h2></div>
+    <div class="intro-copy"><p>From sunlit waters to the deepest trenches, the ocean is a collection of connected worlds. Each layer has its own conditions, creatures and secrets.</p><p>Follow the depth journey to discover how life adapts as sunlight fades and pressure increases.</p><a class="button outline" href="#zones">Explore the layers →</a></div>
+  </div>
+  <div class="fact-strip"><div><b>71%</b><span>of Earth's surface is covered by ocean</span></div><div><b>4</b><span>depth zones in this journey</span></div><div><b>∞</b><span>discoveries still waiting</span></div></div>
+</section>
 
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="tagline">DISCOVER THE UNKNOWN</p>
+<section class="page zones-page" id="zones" data-page="3">
+  <div class="section-head"><div><div class="section-kicker">02 — CHOOSE YOUR DEPTH</div><h2>Descend into<br><em>the deep.</em></h2></div><p>Choose a layer to explore. Your depth marker will follow your journey.</p></div>
+  <div class="depth-layout">
+    <div class="depth-line"><span class="depth-dot"></span><span class="depth-label">SURFACE</span><span class="depth-label">200 m</span><span class="depth-label">1,000 m</span><span class="depth-label">4,000 m+</span></div>
+    <div class="zone-grid">
+      <a class="zone-card surface" href="#sunlight"><span class="zone-number">01 / 04</span><span class="zone-icon">☀</span><h3>Sunlight Zone</h3><p>0–200 metres</p><span class="zone-desc">Bright, warm and full of life.</span><b class="card-arrow">Explore zone ↗</b></a>
+      <a class="zone-card twilight" href="#twilight"><span class="zone-number">02 / 04</span><span class="zone-icon">◒</span><h3>Twilight Zone</h3><p>200–1,000 metres</p><span class="zone-desc">A world of fading light.</span><b class="card-arrow">Explore zone ↗</b></a>
+      <a class="zone-card midnight" href="#midnight"><span class="zone-number">03 / 04</span><span class="zone-icon">✦</span><h3>Midnight Zone</h3><p>1,000–4,000 metres</p><span class="zone-desc">Darkness and glowing life.</span><b class="card-arrow">Explore zone ↗</b></a>
+      <a class="zone-card abyss" href="#abyss"><span class="zone-number">04 / 04</span><span class="zone-icon">◇</span><h3>Abyssal Zone</h3><p>4,000–6,000 metres</p><span class="zone-desc">Cold, quiet and mysterious.</span><b class="card-arrow">Explore zone ↗</b></a>
+    </div>
+  </div>
+</section>
 
-            <h1>EXPLORE THE<br>
-                <span>HIDDEN OCEAN</span>
-            </h1>
+<section class="page zone-detail sunlight" id="sunlight" data-page="4">
+  <div class="zone-heading"><div><div class="section-kicker">ZONE 01 / 04 · 0–200 M</div><h2>Sunlight <em>zone</em></h2><p class="lead">Where sunlight reaches and most familiar ocean life thrives.</p></div><div class="depth-badge">☀ <span>0–200 m</span><small>EPipelagic</small></div></div>
+  <div class="zone-info"><div class="zone-visual sun-visual"><span class="big-sun">☼</span><span class="visual-caption">SUNLIT WATERS</span></div><div class="zone-facts"><h3>A bright beginning</h3><p>Sunlight supports photosynthesis, helping tiny drifting organisms form the foundation of many ocean food webs. This zone is home to coral reefs, schools of fish and large marine animals.</p><div class="mini-facts"><span><b>Light</b> Abundant</span><span><b>Temperature</b> Variable</span><span><b>Life</b> Very diverse</span></div></div></div>
+  <div class="species-head"><h3>Meet the residents</h3><span>Tap a card to discover more</span></div><div class="species-grid" id="species-sunlight"></div>
+  <div class="zone-next"><a href="#twilight">Continue deeper ↓ Twilight zone</a></div>
+</section>
 
-            <p class="description">
-                Dive into the mysterious world beneath the waves.
-                Discover the beauty, secrets and wonders of the deep blue.
-            </p>
+<section class="page zone-detail twilight" id="twilight" data-page="5">
+  <div class="zone-heading"><div><div class="section-kicker">ZONE 02 / 04 · 200–1,000 M</div><h2>Twilight <em>zone</em></h2><p class="lead">A dim world where only a little sunlight filters through.</p></div><div class="depth-badge">◒ <span>200–1,000 m</span><small>Mesopelagic</small></div></div>
+  <div class="zone-info"><div class="zone-visual twilight-visual"><span class="moon">◒</span><span class="visual-caption">THE LIGHT FADES</span></div><div class="zone-facts"><h3>Between light and dark</h3><p>Sunlight is too weak for most plants to grow here. Many animals migrate upward at night to feed and return to deeper water during the day.</p><div class="mini-facts"><span><b>Light</b> Dim blue</span><span><b>Temperature</b> Cooler</span><span><b>Life</b> Adapted to low light</span></div></div></div>
+  <div class="species-head"><h3>Meet the residents</h3><span>Tap a card to discover more</span></div><div class="species-grid" id="species-twilight"></div>
+  <div class="zone-next"><a href="#midnight">Continue deeper ↓ Midnight zone</a></div>
+</section>
 
-            <a href="#explore" class="explore-btn">
-                START EXPLORING →
-            </a>
-        </div>
+<section class="page zone-detail midnight" id="midnight" data-page="6">
+  <div class="zone-heading"><div><div class="section-kicker">ZONE 03 / 04 · 1,000–4,000 M</div><h2>Midnight <em>zone</em></h2><p class="lead">A world without sunlight, where darkness is complete.</p></div><div class="depth-badge">✦ <span>1,000–4,000 m</span><small>Bathypelagic</small></div></div>
+  <div class="zone-info"><div class="zone-visual midnight-visual"><span class="stars">✦ · ✧ · ✦</span><span class="visual-caption">DARKNESS GLOWS</span></div><div class="zone-facts"><h3>Life in the dark</h3><p>With no sunlight, animals rely on food drifting down from above, other animals or chemical energy around special habitats. Some species produce their own light through bioluminescence.</p><div class="mini-facts"><span><b>Light</b> None</span><span><b>Temperature</b> Cold</span><span><b>Life</b> Specialised</span></div></div></div>
+  <div class="species-head"><h3>Meet the residents</h3><span>Tap a card to discover more</span></div><div class="species-grid" id="species-midnight"></div>
+  <div class="zone-next"><a href="#abyss">Continue deeper ↓ Abyssal zone</a></div>
+</section>
 
-        <div class="scroll-text">
-            SCROLL TO DISCOVER
-        </div>
-    </section>
+<section class="page zone-detail abyss" id="abyss" data-page="7">
+  <div class="zone-heading"><div><div class="section-kicker">ZONE 04 / 04 · 4,000–6,000 M</div><h2>Abyssal <em>zone</em></h2><p class="lead">An immense, cold seafloor plain under extreme pressure.</p></div><div class="depth-badge">◇ <span>4,000–6,000 m</span><small>Abyssopelagic</small></div></div>
+  <div class="zone-info"><div class="zone-visual abyss-visual"><span class="abyss-mark">◇</span><span class="visual-caption">THE ABYSSAL PLAIN</span></div><div class="zone-facts"><h3>Quiet does not mean empty</h3><p>Although conditions are challenging, the abyss supports life adapted to cold, darkness and high pressure. Much of its food arrives as tiny particles drifting down from upper waters.</p><div class="mini-facts"><span><b>Light</b> None</span><span><b>Temperature</b> Near freezing</span><span><b>Life</b> Sparse but present</span></div></div></div>
+  <div class="species-head"><h3>Meet the residents</h3><span>Tap a card to discover more</span></div><div class="species-grid" id="species-abyss"></div>
+  <div class="zone-next"><a href="#life">View all discoveries →</a></div>
+</section>
 
-    <section class="explore-section" id="explore">
-        <p>BEYOND THE SURFACE</p>
-        <h2>A WORLD WAITING TO BE DISCOVERED</h2>
-        <p>
-            The ocean holds countless mysteries.
-            Every depth reveals a new story.
-        </p>
-    </section>
+<section class="page content-page" id="life" data-page="8">
+  <div class="section-kicker">03 — LIFE BELOW THE SURFACE</div><h2>Small worlds.<br><em>Extraordinary life.</em></h2>
+  <p class="page-lead">Explore a selection of ocean residents. Choose any creature to open its discovery card.</p>
+  <div class="all-species-grid" id="allSpecies"></div>
+</section>
 
-    <section class="about-section" id="about">
-        <h2>ABOUT DEEPBLUE</h2>
-        <p>
-            DEEPBLUE is an immersive journey into the hidden
-            wonders of our oceans.
-        </p>
-    </section>
+<section class="page content-page" id="ecosystems" data-page="9">
+  <div class="section-kicker">04 — CONNECTED HABITATS</div><h2>Ocean <em>ecosystems.</em></h2>
+  <p class="page-lead">Ocean habitats connect species, currents, nutrients and climate. Explore three examples.</p>
+  <div class="feature-grid"><article class="feature-card reef"><span>01</span><h3>Coral reefs</h3><p>Busy habitats built by tiny coral animals, supporting a wide variety of marine life.</p></article><article class="feature-card kelp"><span>02</span><h3>Kelp forests</h3><p>Underwater forests that provide food and shelter in cool, sunlit coastal waters.</p></article><article class="feature-card vent"><span>03</span><h3>Hydrothermal vents</h3><p>Seafloor openings where hot, mineral-rich fluids support unusual communities.</p></article></div>
+</section>
 
-    <footer>
-        <p>© 2026 DEEPBLUE. EXPLORE THE UNKNOWN.</p>
-    </footer>
+<section class="page content-page" id="research" data-page="10">
+  <div class="section-kicker">05 — SCIENCE AT SEA</div><h2>How we explore<br><em>the ocean.</em></h2>
+  <p class="page-lead">Researchers use different tools to study ocean depth, habitats and life.</p>
+  <div class="research-list"><div><b>01</b><span class="tool-icon">◉</span><section><h3>Research vessels</h3><p>Floating laboratories that carry scientists, instruments and sampling equipment.</p></section></div><div><b>02</b><span class="tool-icon">▣</span><section><h3>Remotely operated vehicles</h3><p>Underwater robots controlled from a ship, often equipped with cameras and sensors.</p></section></div><div><b>03</b><span class="tool-icon">⌁</span><section><h3>Autonomous floats</h3><p>Instruments that drift through the ocean and collect information such as temperature and salinity.</p></section></div></div>
+</section>
 
+<section class="page content-page" id="facts" data-page="11">
+  <div class="section-kicker">06 — OCEAN KNOWLEDGE</div><h2>Curious about<br><em>the blue?</em></h2>
+  <div class="fact-cards"><article><b>01</b><h3>Light changes with depth</h3><p>Sunlight becomes weaker as it travels through seawater. Below the twilight zone, sunlight no longer reaches.</p></article><article><b>02</b><h3>Pressure increases</h3><p>Water pressure grows with depth, so deep-sea organisms have adaptations for their environment.</p></article><article><b>03</b><h3>Life is connected</h3><p>Food, nutrients and energy move through ocean food webs and link habitats together.</p></article><article><b>04</b><h3>The ocean is dynamic</h3><p>Currents move heat, nutrients and organisms around the planet.</p></article></div>
+</section>
+
+<section class="page content-page" id="foodweb" data-page="12">
+  <div class="section-kicker">07 — THE BIG PICTURE</div><h2>A connected<br><em>food web.</em></h2>
+  <p class="page-lead">Energy moves through ocean ecosystems. This simplified example shows one possible pathway.</p>
+  <div class="food-flow"><div>☼<b>Sunlight</b><small>Energy source</small></div><span>↓</span><div>✧<b>Phytoplankton</b><small>Producers</small></div><span>↓</span><div>◌<b>Zooplankton</b><small>Small consumers</small></div><span>↓</span><div>🐟<b>Small fish</b><small>Consumers</small></div><span>↓</span><div>◈<b>Larger animals</b><small>Predators</small></div></div>
+  <p class="note">This is a simplified illustration. Real ocean food webs have many connected pathways.</p>
+</section>
+
+<section class="page content-page" id="conservation" data-page="13">
+  <div class="section-kicker">08 — PROTECT WHAT WE LOVE</div><h2>A healthier ocean<br><em>starts with us.</em></h2>
+  <p class="page-lead">Ocean health is connected to life on land. Thoughtful choices and collective action can help reduce pressure on marine ecosystems.</p>
+  <div class="action-grid"><div><span>01</span><h3>Reduce waste</h3><p>Use reusables where possible and dispose of rubbish responsibly.</p></div><div><span>02</span><h3>Make informed choices</h3><p>Learn where products come from and support responsible practices.</p></div><div><span>03</span><h3>Keep waterways clean</h3><p>Prevent litter and chemicals from entering drains, rivers and the sea.</p></div><div><span>04</span><h3>Share knowledge</h3><p>Help others understand why ocean habitats and species matter.</p></div></div>
+</section>
+
+<section class="page content-page" id="threats" data-page="14">
+  <div class="section-kicker">09 — UNDERSTANDING THE CHALLENGES</div><h2>What puts oceans<br><em>under pressure?</em></h2>
+  <div class="threat-list"><div><span>01</span><section><h3>Plastic pollution</h3><p>Discarded plastic can harm marine animals and break into smaller pieces that spread through the environment.</p></section></div><div><span>02</span><section><h3>Warming waters</h3><p>Rising ocean temperatures can disrupt habitats, species ranges and coral reef health.</p></section></div><div><span>03</span><section><h3>Habitat damage</h3><p>Some human activities can damage sensitive coastal and deep-sea habitats.</p></section></div><div><span>04</span><section><h3>Overfishing</h3><p>Fishing faster than populations can recover can affect species and food-web balance.</p></section></div></div>
+</section>
+
+<section class="page content-page final-page" id="mission" data-page="15">
+  <div class="section-kicker">10 — YOUR JOURNEY CONTINUES</div><h2>The ocean is vast.<br><em>Stay curious.</em></h2>
+  <p class="page-lead">Every discovery is a reason to keep learning and to care for the blue planet.</p>
+  <div class="final-panel"><div class="final-orb">D</div><div><h3>Thank you for exploring DeepBlue.</h3><p>Return to the surface or revisit any zone to continue your journey.</p><a class="button primary" href="#zones">Explore the zones again →</a></div></div>
+  <p class="source-note">Learning note: Depth ranges and species summaries are simplified for this educational prototype. Check trusted marine-science sources before using facts in formal research.</p>
+</section>
+</main>
+
+<div class="depth-widget" id="depthWidget"><span class="depth-widget-label">YOUR DEPTH</span><b id="depthValue">SURFACE</b><div class="depth-track"><span id="depthFill"></span></div></div>
+<div class="modal" id="speciesModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="modal-close" data-close aria-label="Close">×</button><div class="modal-emoji" id="modalEmoji">🐢</div><div class="section-kicker" id="modalZone">OCEAN DISCOVERY</div><h2 id="modalTitle">Species name</h2><p id="modalText"></p><div class="modal-fact" id="modalFact"></div></article></div>
+<footer><a class="brand" href="#home"><span class="brand-mark">D</span> DEEP<span>BLUE</span></a><span>Explore with curiosity. Protect with care.</span><a href="#home">Back to top ↑</a></footer>
+<script src="script.js"></script>
 </body>
 </html>

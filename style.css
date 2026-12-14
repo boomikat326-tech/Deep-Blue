@@ -1,1 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #031522;
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #00d9ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 10%;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(90deg, rgba(2,15,29,0.95), rgba(2,35,60,0.45)),
+        url('https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=2000&q=90');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #00d9ff;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    color: #00d9ff;
+}
+
+.description {
+    color: #d0e3ed;
+    line-height: 1.8;
+    margin: 25px 0 35px;
+    max-width: 500px;
+    font-size: 14px;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #00bfe8;
+    color: #001722;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.scroll-text {
+    position: absolute;
+    bottom: 35px;
+    left: 10%;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #b6d8e8;
+}
+
+/* EXPLORE SECTION */
+
+.explore-section {
+    padding: 110px 10%;
+    text-align: center;
+    background: linear-gradient(180deg, #062b43, #031522);
+}
+
+.explore-section > p:first-child {
+    color: #00d9ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.explore-section h2 {
+    font-size: clamp(25px, 4vw, 42px);
+    margin: 25px 0;
+}
+
+.explore-section > p:last-child {
+    color: #a8c8d8;
+    line-height: 1.8;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 100px 10%;
+    text-align: center;
+    background: #031522;
+}
+
+.about-section h2 {
+    color: #00d9ff;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    color: #b9d1de;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #010c15;
+    color: #7fa9bb;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 22px 6%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 120px 7%;
+        background-position: center;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}
